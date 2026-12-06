@@ -69,7 +69,7 @@ const Contact = () => {
                             className="contact-pill clickable"
                         >
                             <FaLinkedin className="cp-icon indigo" />
-                            <span>linkedin.com/in/aishwariyakk</span>
+                            <span>aishwariyakk</span>
                         </a>
 
                         <div className="contact-pill">
