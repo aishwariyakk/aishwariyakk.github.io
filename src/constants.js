@@ -189,6 +189,9 @@ export const PROFILE = {
       impact:
         "Published on GitHub; earned IBM Blue Points recognition and a 3-month Google AI Pro award under the Build with Gemini Track 3 (App Builder) program.",
       tech: ["Gemini", "Agentic AI", "Persistent Memory", "Live Grounding", "A2UI Cards"],
+      repos: [
+        { name: "gcp-app-modernization-cymbal", url: "https://github.com/aishwariyakk/gcp-app-modernization-cymbal" },
+      ],
     },
     {
       id: "gemini-fde",
@@ -203,6 +206,14 @@ export const PROFILE = {
       impact:
         "Completed 2 real-world agentic labs within 4 hours at the Google Explore Partner Hackathon and won both 'Gemini Enterprise & ADK' and 'Cloud Dev in GCP' challenge labs at IBM Google Cloud Capability Day 2026.",
       tech: ["Gemini Enterprise", "ADK", "Antigravity", "GCP Cloud Dev", "FDE Patterns"],
+      repos: [
+        { name: "gcp-zero-trust-agent-governance", url: "https://github.com/aishwariyakk/gcp-zero-trust-agent-governance" },
+        { name: "gcp-agent-identity-foundations", url: "https://github.com/aishwariyakk/gcp-agent-identity-foundations" },
+        { name: "gcp-multi-agent-observability-security", url: "https://github.com/aishwariyakk/gcp-multi-agent-observability-security" },
+        { name: "gemini-enterprise-gdrive-sdp-governance", url: "https://github.com/aishwariyakk/gemini-enterprise-gdrive-sdp-governance" },
+        { name: "Code-Assist-Heterogeneous-Multi-Agent-System-ADK-2.0-A2A-", url: "https://github.com/aishwariyakk/Code-Assist-Heterogeneous-Multi-Agent-System-ADK-2.0-A2A-" },
+        { name: "aegis-ops-adk-agent", url: "https://github.com/aishwariyakk/aegis-ops-adk-agent" },
+      ],
     },
     {
       id: "vertex-rag",
@@ -217,6 +228,11 @@ export const PROFILE = {
       impact:
         "Earned the Vertex AI Technical Expert Badge (Top 300 APAC), GenAI L400 Skill Badge (Top 500 participants), and 4 Google Cloud certifications including Professional Data Engineer & Cloud Architect.",
       tech: ["Vertex AI", "Model Garden", "RAG", "BigQuery ML", "Dataflow"],
+      repos: [
+        { name: "adk-agent-hillclimbing-autoraters", url: "https://github.com/aishwariyakk/adk-agent-hillclimbing-autoraters" },
+        { name: "coding-agent-hill-climbing", url: "https://github.com/aishwariyakk/coding-agent-hill-climbing" },
+        { name: "adk-cost-optimization-lab", url: "https://github.com/aishwariyakk/adk-cost-optimization-lab" },
+      ],
     },
     {
       id: "ica-bob-suite",

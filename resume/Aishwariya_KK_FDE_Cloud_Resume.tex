@@ -1,0 +1,176 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Avenir Next}[
+  UprightFont = * Regular,
+  BoldFont = * Demi Bold,
+  ItalicFont = * Italic,
+  BoldItalicFont = * Demi Bold Italic
+]
+\usepackage[top=0.42in, bottom=0.42in, left=0.48in, right=0.48in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\providecommand{\IfDocumentMetadataT}[1]{}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{primary}{HTML}{1D4ED8}
+\definecolor{ink}{HTML}{0F172A}
+\definecolor{muted}{HTML}{475569}
+\definecolor{rulecol}{HTML}{CBD5E1}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\urlstyle{same}
+\color{ink}
+
+% Modern minimalist section formatting with tracked uppercase
+\titleformat{\section}
+  {\color{primary}\bfseries\fontsize{9.6}{11.5}\selectfont\addfontfeature{LetterSpace=6.0}}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [\vspace{-0.48em}{\color{rulecol}\rule{\textwidth}{0.6pt}}\vspace{-0.18em}]
+\titlespacing*{\section}{0pt}{6pt}{2.5pt}
+
+\setlist[itemize]{
+  leftmargin=1.1em,
+  itemsep=1.3pt,
+  parsep=0pt,
+  topsep=1.2pt,
+  partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{2pt}
+  \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r @{}}
+    \textbf{\fontsize{9.8}{11.5}\selectfont\color{ink}#1} & \textbf{\fontsize{9.0}{10.8}\selectfont\color{muted}#3} \\
+    \textit{\fontsize{9.0}{10.8}\selectfont\color{muted}#2} & \textit{\fontsize{8.7}{10.4}\selectfont\color{muted}#4} \\
+  \end{tabular*}\par
+  \vspace{2pt}
+}
+
+\newcommand{\subGroup}[1]{
+  \vspace{3.5pt}
+  {\fontsize{9.2}{11}\selectfont\textbf{\color{primary}#1}}\par
+  \vspace{1pt}
+}
+
+\begin{document}
+
+% ---------- MODERN LEFT-ALIGNED HEADER ----------
+{\fontsize{21}{23}\selectfont\bfseries\color{ink} Aishwariya K. K.}\\[2pt]
+{\fontsize{9.8}{11.6}\selectfont\bfseries\color{primary} Forward Deployed Engineer (Gemini Enterprise \& Agentic AI) \textbar{} Google Cloud \& Enterprise IAM Engineer}\\[3pt]
+{\fontsize{8.7}{10.5}\selectfont\color{muted}
+  Bengaluru, India \textbar{} +91-9495283624 \textbar{}
+  \href{mailto:aishwariyakk@gmail.com}{\color{ink}aishwariyakk@gmail.com} \textbar{}
+  \href{https://aishwariyakk.in}{\color{primary}aishwariyakk.in} \textbar{}
+  \href{https://www.linkedin.com/in/aishwariyakk}{\color{primary}linkedin.com/in/aishwariyakk} \textbar{}
+  \href{https://github.com/aishwariyakk}{\color{primary}github.com/aishwariyakk}
+}\par
+\vspace{2pt}
+{\color{primary}\rule{\textwidth}{1.2pt}}
+\vspace{-4pt}
+
+% ---------- SUMMARY ----------
+\section{Professional Summary}
+{\fontsize{9.3}{11.6}\selectfont
+Google Cloud \& Enterprise IAM Specialist with \textbf{5+ years at IBM Consulting} delivering mission-critical cloud migrations, identity governance, SAP/PLM integrations, and AI automation for global Aerospace \& Defense leaders (\textbf{Airbus} and \textbf{Bombardier}). Google Cloud Certified (\textbf{PCA}, \textbf{PDE}, \textbf{Generative AI Leader}) with hands-on \textbf{Gemini Enterprise Forward Deployed Engineer (FDE)} experience building multi-agent architectures (\textbf{ADK 2.0}, \textbf{A2A}, \textbf{MCP}) and Zero-Trust AI governance (\textbf{Model Armor}, \textbf{SDP}, \textbf{Agent Identity}). Uniquely positioned to bridge complex, regulated enterprise estates (SOX, Export Control, multi-tier supplier RBAC) with secure, production-ready Agentic AI---backed by \textbf{IEEE TENCON 2025} ML research.
+}
+
+% ---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+{\fontsize{9.1}{11.4}\selectfont
+\textbf{\color{primary}Agentic AI \& Gemini Enterprise:} Google ADK 2.0, A2A Protocol, Model Context Protocol (MCP), LangGraph, Vertex AI Agent Runtime, Skills Registry \& Memory Bank, Federated Connectors, RAG, LLM-as-a-Judge / Autoraters, Trajectory Analysis, Token \& Cost Optimization (Model Tiering, Context Caching), IBM watsonx, IBM Bob, ICA\\
+\textbf{\color{primary}Agent Security \& Observability:} Zero-Trust Agent Identity, Agent Gateway, Model Armor, Sensitive Data Protection (SDP / DLP), SCC AI Protection, OpenTelemetry Tracing, Agent Topology\\
+\textbf{\color{primary}Cloud \& Infrastructure:} Google Cloud Platform (GCE, GCVE, GKE, Cloud Run, BigQuery, BigQuery Vector Search, Dataflow, IAP, Secret Manager, M2VM), AWS, Microsoft Azure, Python, Docker, Linux/AIX Shell Scripting, Git\\
+\textbf{\color{primary}IAM \& Security Governance:} IBM Tivoli Identity Manager (ITIM), Tivoli Directory Integrator (TDI), Oracle OUD 14c, Active Directory, LDAP, SiteMinder SSO, Dynamic RBAC, SOX \& Export Control Compliance, SSL/TLS\\
+\textbf{\color{primary}Enterprise Platforms \& Data:} SAP Cloud for Customer (C4C), SAP SuccessFactors (AskHR / ECSC), SAP CPI / BTP, SAP ECC, Windchill Quality Solutions (WQS FRACAS), CATIA / ENOVIA PLM, Oracle DB / DB2 (SQL), ServiceNow, Power BI\par
+}
+
+% ---------- AGENTIC AI PORTFOLIO ----------
+\section{\href{https://github.com/aishwariyakk}{Gemini Enterprise \& Agentic AI Portfolio}}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item \textbf{Zero-Trust Agent Governance \& Security:} Built and documented end-to-end enterprise security reference architectures using \textbf{Agent Gateway, IAP, Model Armor, Sensitive Data Protection (SDP/DLP), Agent Identity Auth Manager, and SCC AI Protection}---covering zero-secret authentication, OpenTelemetry tracing, Agent Topology, and federated Google Drive/Notebook inline governance. (\textit{Repos: \href{https://github.com/aishwariyakk/gcp-zero-trust-agent-governance}{\color{primary}Zero-Trust} \textbar{} \href{https://github.com/aishwariyakk/gcp-agent-identity-foundations}{\color{primary}Agent Identity} \textbar{} \href{https://github.com/aishwariyakk/gcp-multi-agent-observability-security}{\color{primary}Observability} \textbar{} \href{https://github.com/aishwariyakk/gemini-enterprise-gdrive-sdp-governance}{\color{primary}GDrive SDP}})
+  \item \textbf{Heterogeneous Multi-Agent Systems \& SRE Automation:} Engineered a multi-agent Code Assist system using \textbf{Google ADK 2.0, A2A protocol, LangGraph, MCP, BigQuery Vector Search, and Vertex AI Memory Bank} across Agent Runtime, Cloud Run, and GKE; built \textbf{AegisOps}, a modular AI Incident Commander leveraging ADK Skills and Vertex AI Skills Registry. (\textit{Repos: \href{https://github.com/aishwariyakk/Code-Assist-Heterogeneous-Multi-Agent-System-ADK-2.0-A2A-}{\color{primary}Code Assist ADK/A2A} \textbar{} \href{https://github.com/aishwariyakk/aegis-ops-adk-agent}{\color{primary}AegisOps}})
+  \item \textbf{Agent Evaluation, Hillclimbing \& Cost Optimization:} Applied \textbf{LLM-as-a-Judge autoraters}, intra-rater reliability analysis, and trajectory analysis to iteratively hill-climb ADK agents on Gemini 3 and Flash-Lite; optimized multi-agent token economics via model tiering, context caching, and retrieval controls. (\textit{Repos: \href{https://github.com/aishwariyakk/adk-agent-hillclimbing-autoraters}{\color{primary}Autoraters} \textbar{} \href{https://github.com/aishwariyakk/coding-agent-hill-climbing}{\color{primary}Coding Hillclimbing} \textbar{} \href{https://github.com/aishwariyakk/adk-cost-optimization-lab}{\color{primary}Cost Optimization}})
+  \item \textbf{Hackathons, AI Applications \& Cloud Modernization:} Individually built and deployed Gemini Enterprise agents across two enterprise labs in a 4-hour \textbf{Google Explore Partner Hackathon (Antigravity)} sprint; built \textbf{GlobeTrotter AI} and internal ITSM AI assistants (\textbf{Incident Resolution Analyst} in ICA, \textbf{FocusFlow} for 2026 watsonx Challenge); authored an AWS-to-GCP modernization study (M2VM, GKE, Cloud Run). (\textit{Repo: \href{https://github.com/aishwariyakk/gcp-app-modernization-cymbal}{\color{primary}AWS-to-GCP Modernization}})
+\end{itemize}
+
+% ---------- EXPERIENCE ----------
+\section{Professional Experience}
+
+\resumeSubheading
+  {Application Consultant --- Cloud Modernization, IAM \& Enterprise Platforms}{IBM India Pvt. Ltd. (IBM Consulting) --- Clients: Airbus \& Bombardier (Aerospace \& Defense)}
+  {Aug 2021 -- Present}{Bengaluru, India \& Montreal, Canada}
+
+\subGroup{Google Cloud Migration \& Enterprise Divestiture}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item \textbf{End-to-End GCP Separation \& Onsite Cutover:} Served as functional and validation SME (\textbf{14-day onsite deployment in Montreal, Canada}) for the Airbus--Bombardier IBM--Google Cloud divestiture program---migrating \textbf{1,250+ VMs} and separating \textbf{574 aerospace applications} across GCP (GCVE, Bare Metal, IP4G) from migration discovery through TCOE test-case authoring, Dry Run, UAT, and production cutover.
+  \item \textbf{Zero-Defect Go-Live Execution:} Led functional validation and cutover testing for core identity and engineering platforms (ITIM, ARMS, WQS FRACAS), meeting a board-declared January 2025 deadline with \textbf{zero critical or high defects} to ensure uninterrupted A220 aircraft production.
+\end{itemize}
+
+\newpage
+\subGroup{Enterprise IAM, Data Governance \& Automation (ITIM, ARMS, LDAP)}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item \textbf{Multi-Tier Partner Governance:} Administered GCP-hosted IBM Tivoli Identity Manager (ITIM) and Access Request Management (ARMS) for \textbf{50,000+ internal and 7,000+ external partner identities}, enforcing SOX, Export Control, and nationality-based RBAC across restricted aerospace PLM systems (CATIA, ENOVIA, Documentum, FRACAS).
+  \item \textbf{Bulk Production Remediation:} Led and executed a production LDAP/ITIM cleanup RFC for Airbus, scripting controlled deletion of \textbf{28,000+ inactive Person and Account objects} with \textbf{zero deletion errors}, full replication validation, and rollback controls; resolved P1 incidents including recreating \textbf{1,000+ LDAP accounts} and FTS+/DataPower failures.
+  \item \textbf{Identity Pipelines \& Directory Upgrades:} Modified Tivoli Directory Integrator (TDI) assembly lines to implement custom LDAP object classes for universal logon synchronization (earning formal project recognition); supported production cutover and hypercare for legacy Sun LDAP to \textbf{Oracle OUD 14c}.
+  \item \textbf{Policy Provisioning \& Security:} Maintained multi-qualifier provisioning policies keeping external supplier onboarding turnaround at \textbf{$\sim$3 days} (down from $\sim$15 days manually); analyzed recurring ARMS password-reset incidents to reduce repeat L2 support volume and validated bulk SSL/TLS certificate renewals.
+\end{itemize}
+
+\subGroup{Aerospace Engineering \& Enterprise SaaS Integration (WQS FRACAS \& SAP C4C)}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item \textbf{GCP-Hosted Engineering Platform:} Administered Windchill Quality Solutions (WQS FRACAS) on GCP supporting safety, certification, and Problem Report-to-RCA lifecycles across aircraft programs; enforced LDAP-integrated RBAC and Export Control Sensitive data flags across separated client instances.
+  \item \textbf{SAP HR \& Ticketing Integration:} Configured and administered SAP SuccessFactors Employee Central Service Center (AskHR / ECSC) integrated with SAP C4C, SAP BTP, and SAP CPI---managing employee replication iFlows, custom KUT fields, 2-level catalogs, SLA routing, and QA/Prod releases.
+  \item \textbf{Major Platform Modernizations:} Executed end-to-end integration testing and validation for a 14-year Bombardier \textbf{SAP ECC} upgrade (ARMS/ITIM readiness) and a Windows 11 compatibility rollout for the CATIA/ENOVIA FRACAS ecosystem (achieving a \textbf{``Very Satisfied'' OSAT}).
+\end{itemize}
+
+\subGroup{Client Delivery \& Stakeholder Leadership}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item \textbf{Sustained High-Trust Execution:} Delivered \textbf{1,500+ production incidents, change requests, and RITMs} (2022--2026) across Airbus and Bombardier with zero preventable SLA misses and \textbf{100\%+ utilization} (103\% in 2026); earned \textbf{10/10 NPS} (WQS FRACAS \& ITIM Support), \textbf{9/10 NPS} (ITIM Onboarding), and \textbf{8/10 NPS} (Bombardier Supplier Onboarding).
+  \item \textbf{Executive Communication \& Enablement:} Organized and hosted All-Hands Meetings (AHM) across a 10-client Aerospace \& Defense portfolio; led multi-session Knowledge Transfer (KT) programs across ITIM, ARMS, and FRACAS.
+\end{itemize}
+
+\resumeSubheading
+  {Electronics Engineer Intern}{Axxonet System Technologies Pvt. Ltd.}
+  {Feb 2021 -- Apr 2021}{Bengaluru, India}
+\begin{itemize}\fontsize{9.2}{11.4}\selectfont
+  \item Revamped FPGA IP cores in \textbf{VHDL and Verilog} achieving a \textbf{10\% performance gain}; implemented a FIFO communication layer reducing data-transfer latency by \textbf{20\%} and improving NIOS II processor utilization by \textbf{15\%}.
+\end{itemize}
+
+% ---------- PUBLICATIONS ----------
+\section{Publications \& Research}
+\begin{itemize}\fontsize{9.1}{11.3}\selectfont
+  \item \textbf{IEEE TENCON 2025 (IEEE Region 10 Flagship Conference):} \textit{``Preserving Cluster Identity Across Time: An Incremental Cosine Similarity Approach''}, Kota Kinabalu, Malaysia, Oct 2025 (IEEE Xplore: Feb 2026). \href{https://doi.org/10.1109/TENCON66050.2025.11375049}{\color{primary}DOI: 10.1109/TENCON66050.2025.11375049}
+  \item \textbf{Springer LNDECT Vol. 46 (2020):} \textit{``Zone Safe Traffic Assist System \& Automated Vehicle with Real Time Tracking \& Collision Notification''}. \href{https://doi.org/10.1007/978-3-030-38040-3_75}{\color{primary}DOI: 10.1007/978-3-030-38040-3\_75}
+\end{itemize}
+
+% ---------- CERTIFICATIONS & TRAINING ----------
+\section{Certifications \& Training}
+\begin{itemize}\fontsize{9.1}{11.3}\selectfont
+  \item \textbf{Google Cloud Gemini Enterprise FDE Training (Dec 2026):} Completed 8 hands-on enterprise challenge labs covering multi-agent architecture (ADK/A2A/MCP), Zero-Trust identity \& inline SDP governance, observability, autorater hillclimbing, and token optimization.
+  \item \textbf{Google Cloud Certifications:} Professional Cloud Architect (PCA) \textbar{} Professional Data Engineer (PDE) \textbar{} Generative AI Leader \textbar{} Cloud Digital Leader (CDL) \textbar{} Gemini Enterprise Certified Partner Specialist (Agent Development \& Deployment).
+  \item \textbf{Multi-Cloud \& AI:} AWS Cloud Practitioner \textbar{} Microsoft Azure Fundamentals (AZ-900) \textbar{} IBM watsonx.ai Technical Sales (L4).
+\end{itemize}
+
+% ---------- HONOURS & AWARDS ----------
+\section{Honours \& Awards}
+\begin{itemize}\fontsize{9.1}{11.3}\selectfont
+  \item \textbf{IBM Consulting Google Cloud Capability Day 2026 (2 Awards):} Google Cloud Hero Game Winner (Gemini Enterprise \& ADK + Cloud Dev in GCP) and GCP Learning Star.
+  \item \textbf{IBM Consulting Google Cloud Capability Day 2025 (2 Awards):} Google Cloud Hero Game Winner (Gemini \& Vertex AI + Multimodality) and GenAI L400 Certification Award.
+  \item \textbf{Cloud \& Learning Recognition:} \textbf{GenAI Technical Expert (Top 300 APAC)} \textbar{} Top 500 Google Cloud Partner Challenge \textbar{} 60+ GCP Skill Badges \textbar{} \textbf{IBM Champion Learner Gold (2025 \& 2026 --- 405+ learning hours)}.
+\end{itemize}
+
+% ---------- EDUCATION ----------
+\section{Education}
+{\fontsize{8.9}{10.9}\selectfont
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r @{}}
+  \textbf{M.Tech, VLSI \& Embedded Systems} --- Government Engineering College Idukki, KTU \textbar{} \textbf{CGPA: 8.82} & \textbf{\color{muted}2018 -- 2020} \\
+  \textbf{B.Tech, Electronics \& Comm. Engg.} --- Vimal Jyothi Engineering College, KU \textbar{} \textbf{CGPA: 8.10} & \textbf{\color{muted}2014 -- 2018} \\
+\end{tabular*}
+}
+
+\end{document}

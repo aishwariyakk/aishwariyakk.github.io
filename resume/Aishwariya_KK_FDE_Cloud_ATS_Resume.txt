@@ -1,0 +1,198 @@
+AISHWARIYA K. K.
+Forward Deployed Engineer (Gemini Enterprise & Agentic AI) | Google Cloud & Enterprise IAM Engineer
+Bengaluru, India | +91-9495283624 | aishwariyakk@gmail.com
+Portfolio: https://aishwariyakk.in | LinkedIn: https://www.linkedin.com/in/aishwariyakk | GitHub: https://github.com/aishwariyakk
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+Google Cloud & Enterprise IAM Specialist with 5+ years at IBM Consulting delivering
+mission-critical cloud migrations, identity governance, SAP/PLM integrations, and
+AI automation for global Aerospace & Defense leaders (Airbus and Bombardier).
+Google Cloud Certified (Professional Cloud Architect, Professional Data Engineer,
+Generative AI Leader) with hands-on Gemini Enterprise Forward Deployed Engineer
+(FDE) experience building multi-agent architectures (ADK 2.0, A2A, MCP) and
+Zero-Trust AI governance (Model Armor, Sensitive Data Protection, Agent Identity).
+Uniquely positioned to bridge complex, regulated enterprise estates (SOX, Export
+Control, multi-tier supplier RBAC) with secure, production-ready Agentic AI—backed
+by peer-reviewed IEEE TENCON 2025 machine learning research.
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+Agentic AI & Gemini Enterprise:
+  Google ADK 2.0, Agent-to-Agent (A2A) Protocol, Model Context Protocol (MCP),
+  LangGraph, Vertex AI Agent Runtime, Skills Registry & Memory Bank, Federated
+  Connectors, RAG, LLM-as-a-Judge / Autoraters, Trajectory Analysis, Token & Cost
+  Optimization (Model Tiering, Context Caching), IBM watsonx, IBM Bob, ICA
+
+Agent Security & Observability:
+  Zero-Trust Agent Identity, Agent Gateway, Model Armor, Sensitive Data
+  Protection (SDP / DLP), SCC AI Protection, OpenTelemetry Tracing, Agent Topology
+
+Cloud & Infrastructure:
+  Google Cloud Platform (GCE, GCVE, GKE, Cloud Run, BigQuery, BigQuery Vector
+  Search, Dataflow, IAP, Secret Manager, M2VM), AWS, Microsoft Azure, Python,
+  Docker, Linux/AIX Shell Scripting, Git
+
+IAM & Security Governance:
+  IBM Tivoli Identity Manager (ITIM), Tivoli Directory Integrator (TDI), Oracle
+  OUD 14c, Active Directory, LDAP, SiteMinder SSO, Dynamic RBAC, SOX & Export
+  Control Compliance, SSL/TLS Certificate Management
+
+Enterprise Platforms & Data:
+  SAP Cloud for Customer (C4C), SAP SuccessFactors (AskHR / ECSC), SAP CPI /
+  BTP, SAP ECC, Windchill Quality Solutions (WQS FRACAS), CATIA / ENOVIA PLM,
+  Oracle DB / DB2 (SQL), ServiceNow, Power BI, Tableau
+
+================================================================================
+GEMINI ENTERPRISE & AGENTIC AI PORTFOLIO (github.com/aishwariyakk)
+================================================================================
+* Zero-Trust Agent Governance & Security
+  - Built and documented end-to-end enterprise security reference architectures
+    using Agent Gateway, IAP, Model Armor, Sensitive Data Protection (SDP/DLP),
+    Agent Identity Auth Manager, and SCC AI Protection—covering zero-secret
+    authentication, OpenTelemetry tracing, Agent Topology, and federated Google
+    Drive/Notebook inline governance.
+  - Repos: gcp-zero-trust-agent-governance, gcp-agent-identity-foundations,
+    gcp-multi-agent-observability-security, gemini-enterprise-gdrive-sdp-governance
+
+* Heterogeneous Multi-Agent Systems & SRE Automation
+  - Engineered a multi-agent Code Assist system using Google ADK 2.0, A2A
+    protocol, LangGraph, MCP, BigQuery Vector Search, and Vertex AI Memory Bank
+    across Agent Runtime, Cloud Run, and GKE.
+  - Built AegisOps, a modular AI Incident Commander leveraging ADK Skills and
+    Vertex AI Skills Registry for automated incident triage and remediation.
+  - Repos: Code-Assist-Heterogeneous-Multi-Agent-System-ADK-2.0-A2A-,
+    aegis-ops-adk-agent
+
+* Agent Evaluation, Hillclimbing & Cost Optimization
+  - Applied LLM-as-a-Judge autoraters, intra-rater reliability analysis, and
+    trajectory analysis to iteratively hill-climb ADK agents on Gemini 3 and
+    Flash-Lite; optimized multi-agent token economics via model tiering,
+    context caching, and retrieval controls.
+  - Repos: adk-agent-hillclimbing-autoraters, coding-agent-hill-climbing,
+    adk-cost-optimization-lab
+
+* Hackathons, AI Applications & Cloud Modernization
+  - Individually built and deployed Gemini Enterprise agents across two
+    enterprise labs in a 4-hour Google Explore Partner Hackathon (Antigravity).
+  - Built GlobeTrotter AI (Build with Gemini) and internal ITSM AI assistants
+    (Incident Resolution Analyst in IBM Consulting Advantage, FocusFlow for the
+    2026 watsonx Challenge, and Watson Assistant Skill Connect).
+  - Authored an end-to-end AWS-to-GCP application modernization case study
+    spanning Migrate to Virtual Machines (M2VM), GKE, and Cloud Run.
+  - Repo: gcp-app-modernization-cymbal
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+Application Consultant - Cloud Modernization, IAM & Enterprise Platforms
+IBM India Pvt. Ltd. (IBM Consulting) | Bengaluru, India & Montreal, Canada
+Clients: Airbus & Bombardier (Aerospace & Defense) | Aug 2021 - Present
+
+Google Cloud Migration & Enterprise Divestiture:
+* End-to-End GCP Separation & Onsite Cutover: Served as functional and
+  validation SME (14-day onsite deployment in Montreal, Canada) for the
+  Airbus-Bombardier IBM-Google Cloud divestiture program—migrating 1,250+ VMs
+  and separating 574 aerospace applications across GCP (GCVE, Bare Metal, IP4G)
+  from initial migration discovery through TCOE test-case authoring, Dry Run,
+  UAT, and production cutover.
+* Zero-Defect Go-Live Execution: Led functional validation and cutover testing
+  for core identity and engineering platforms (ITIM, ARMS, WQS FRACAS), meeting
+  a board-declared January 2025 deadline with zero critical or high defects to
+  ensure uninterrupted A220 aircraft production.
+
+Enterprise IAM, Data Governance & Automation (ITIM, ARMS, LDAP):
+* Multi-Tier Partner Governance: Administered GCP-hosted IBM Tivoli Identity
+  Manager (ITIM) and Access Request Management (ARMS) for 50,000+ internal and
+  7,000+ external partner identities, enforcing SOX, Export Control, and
+  nationality-based RBAC across restricted aerospace PLM systems (CATIA,
+  ENOVIA, Documentum, FRACAS).
+* Bulk Production Remediation: Led and executed a production LDAP/ITIM cleanup
+  RFC for Airbus, scripting the controlled deletion of 28,000+ inactive Person
+  and Account objects with zero deletion errors, full directory replication
+  validation, and rollback controls; resolved P1 incidents including recreating
+  1,000+ LDAP accounts and troubleshooting FTS+/DataPower integration failures.
+* Identity Pipelines & Directory Upgrades: Modified Tivoli Directory Integrator
+  (TDI) assembly lines to implement custom LDAP object classes for universal
+  logon synchronization (earning formal project recognition); supported
+  production cutover and hypercare for legacy Sun LDAP to Oracle OUD 14c.
+* Policy Provisioning & Security: Maintained multi-qualifier provisioning
+  policies keeping external supplier onboarding turnaround at ~3 days (down
+  from ~15 days manually); analyzed recurring ARMS password-reset incidents to
+  reduce repeat L2 volume and validated bulk SSL/TLS certificate renewals.
+
+Aerospace Engineering & Enterprise SaaS Integration (WQS FRACAS & SAP C4C):
+* GCP-Hosted Engineering Platform: Administered Windchill Quality Solutions
+  (WQS FRACAS) on GCP supporting safety, certification, and Problem
+  Report-to-RCA lifecycles across aircraft programs; enforced LDAP-integrated
+  RBAC and Export Control Sensitive data flags across separated client instances.
+* SAP HR & Ticketing Integration: Configured and administered SAP
+  SuccessFactors Employee Central Service Center (AskHR / ECSC) integrated with
+  SAP C4C, SAP BTP, and SAP CPI—managing employee data replication iFlows,
+  custom KUT fields, 2-level service catalogs, SLA routing, and quarterly QA/Prod
+  releases.
+* Major Platform Modernizations: Executed end-to-end integration testing and
+  validation for a 14-year Bombardier SAP ECC upgrade (ARMS/ITIM readiness) and
+  a Windows 11 compatibility rollout for the CATIA/ENOVIA FRACAS ecosystem
+  (achieving a "Very Satisfied" OSAT rating).
+
+Client Delivery & Stakeholder Leadership:
+* Sustained High-Trust Execution: Delivered 1,500+ production incidents, change
+  requests, and RITMs (2022-2026) across Airbus and Bombardier with zero
+  preventable SLA misses and 100%+ utilization (103% in 2026); earned 10/10 NPS
+  (WQS FRACAS & ITIM Support), 9/10 NPS (ITIM Onboarding), and 8/10 NPS
+  (Bombardier Supplier Onboarding).
+* Executive Communication & Enablement: Organized and hosted All-Hands Meetings
+  (AHM) across a 10-client Aerospace & Defense portfolio; led multi-session
+  Knowledge Transfer (KT) programs across ITIM, ARMS, and FRACAS.
+
+--------------------------------------------------------------------------------
+Electronics Engineer Intern
+Axxonet System Technologies Pvt. Ltd. | Bengaluru, India | Feb 2021 - Apr 2021
+* Revamped FPGA IP cores in VHDL and Verilog achieving a 10% performance gain;
+  implemented a FIFO communication layer reducing data-transfer latency by 20%
+  and improving NIOS II processor utilization by 15%.
+
+================================================================================
+PUBLICATIONS & RESEARCH
+================================================================================
+* IEEE TENCON 2025 (IEEE Region 10 Flagship Conference):
+  "Preserving Cluster Identity Across Time: An Incremental Cosine Similarity
+  Approach", Kota Kinabalu, Malaysia, Oct 2025 (IEEE Xplore: Feb 2026).
+  DOI: 10.1109/TENCON66050.2025.11375049
+
+* Springer LNDECT Vol. 46 (2020):
+  "Zone Safe Traffic Assist System & Automated Vehicle with Real Time Tracking
+  & Collision Notification".
+  DOI: 10.1007/978-3-030-38040-3_75
+
+================================================================================
+CERTIFICATIONS, TRAINING & AWARDS
+================================================================================
+* Google Cloud Gemini Enterprise Forward Deployed Engineer (FDE) Training
+  (Dec 2026): Completed 8 hands-on enterprise challenge labs covering multi-agent
+  architecture (ADK / A2A / MCP), Zero-Trust identity & inline SDP governance,
+  observability, autorater hillclimbing, and token cost optimization.
+* Google Cloud Certifications: Professional Cloud Architect (PCA) | Professional
+  Data Engineer (PDE) | Generative AI Leader | Cloud Digital Leader (CDL) |
+  Gemini Enterprise Certified Partner Specialist (Agent Development & Deployment)
+* Multi-Cloud & AI: AWS Certified Cloud Practitioner | Microsoft Certified:
+  Azure Fundamentals (AZ-900) | IBM watsonx.ai Technical Sales Advanced (L4)
+* IBM Consulting Google Cloud Capability Day 2026 (2 Awards): Google Cloud Hero
+  Game Winner (Gemini Enterprise & ADK + Cloud Dev in GCP) & GCP Learning Star
+* IBM Consulting Google Cloud Capability Day 2025 (2 Awards): Google Cloud Hero
+  Game Winner (Gemini & Vertex AI + Multimodality) & GenAI L400 Award
+* Additional Honours: GenAI Technical Expert Badge (Top 300 APAC) | Top 500
+  Google Cloud Partner Skill Badge Challenge | 60+ Google Cloud Skill Badges |
+  IBM Champion Learner Gold (2025 & 2026 - 405+ learning hours)
+
+================================================================================
+EDUCATION
+================================================================================
+* Master of Technology (M.Tech), VLSI & Embedded Systems
+  Government Engineering College Idukki, KTU | CGPA: 8.82 | 2018 - 2020
+
+* Bachelor of Technology (B.Tech), Electronics & Communication Engineering
+  Vimal Jyothi Engineering College, KU | CGPA: 8.10 | 2014 - 2018

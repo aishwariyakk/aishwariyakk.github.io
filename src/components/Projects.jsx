@@ -16,6 +16,7 @@ import {
     FaArrowRight,
     FaSitemap,
     FaChartLine,
+    FaGithub,
 } from "react-icons/fa";
 import { PROFILE } from "../constants";
 import "./Projects.css";
@@ -217,6 +218,27 @@ const Projects = ({ selectedProject, onSelectProject }) => {
                                     </span>
                                 ))}
                             </div>
+
+                            {selectedProject.repos && selectedProject.repos.length > 0 && (
+                                <div className="proj-modal-repos">
+                                    <div className="proj-detail-label">
+                                        <FaGithub /> GitHub Repositories
+                                    </div>
+                                    <div className="repo-links-wrap">
+                                        {selectedProject.repos.map((r) => (
+                                            <a
+                                                key={r.name}
+                                                href={r.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="repo-link-pill"
+                                            >
+                                                <FaGithub /> {r.name}
+                                            </a>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
                         </Motion.div>
                     </Motion.div>
                 )}
