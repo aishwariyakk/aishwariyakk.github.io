@@ -119,7 +119,7 @@ const Hero = ({ onOpenPalette }) => {
                             rel="noopener noreferrer"
                             className="btn-outline btn-resume"
                         >
-                            <FaFilePdf /> One-Page Resume
+                            <FaFilePdf /> Resume
                         </a>
                         <button
                             type="button"

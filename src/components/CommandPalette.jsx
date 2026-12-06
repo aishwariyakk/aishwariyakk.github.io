@@ -40,7 +40,7 @@ const CommandPalette = ({ isOpen, onClose, onSelectProject }) => {
             {
                 id: "act-resume",
                 group: "Actions",
-                label: "Open One-Page LaTeX Resume (PDF)",
+                label: "Open Resume (PDF)",
                 hint: "PDF",
                 external: PROFILE.contact.resumeUrl,
                 icon: <FaFilePdf />,
