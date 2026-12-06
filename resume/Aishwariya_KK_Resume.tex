@@ -1,0 +1,137 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.31in, bottom=0.29in, left=0.42in, right=0.42in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\providecommand{\IfDocumentMetadataT}[1]{}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{primary}{HTML}{0F2C59}
+\definecolor{muted}{HTML}{4A5568}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\urlstyle{same}
+
+% Section formatting
+\titleformat{\section}
+  {\color{primary}\bfseries\fontsize{9.4}{11}\selectfont}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [\vspace{-0.48em}{\color{primary}\rule{\textwidth}{0.65pt}}\vspace{-0.22em}]
+\titlespacing*{\section}{0pt}{3.8pt}{1.5pt}
+
+% Custom list formatting
+\setlist[itemize]{
+  leftmargin=1.0em,
+  itemsep=0.9pt,
+  parsep=0pt,
+  topsep=0.8pt,
+  partopsep=0pt
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}
+  \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r @{}}
+    \textbf{\fontsize{8.9}{10.5}\selectfont\color{black}#1} \textbar{} \textit{\fontsize{8.5}{10}\selectfont\color{muted}#2} & \textbf{\fontsize{8.4}{10}\selectfont\color{muted}#3} \\
+  \end{tabular*}\par
+  \ifx&#4&\else
+    {\fontsize{7.9}{9.4}\selectfont\color{muted}\textit{#4}}\par
+  \fi
+  \vspace{0.4pt}
+}
+
+\begin{document}
+
+% ---------- HEADER ----------
+\begin{center}
+  {\fontsize{16.5}{19}\selectfont\bfseries\color{primary} AISHWARIYA K. K.}\\[1.5pt]
+  {\fontsize{8.8}{10.4}\selectfont\bfseries\color{muted} Application Developer \textbar{} Google Cloud \& Agentic AI (FDE) \textbar{} Enterprise Automation \& IAM}\\[1.5pt]
+  {\fontsize{8.1}{9.7}\selectfont
+    Bengaluru, India \textbar{} +91-9495283624 \textbar{}
+    \href{mailto:aishwariyakk@gmail.com}{\color{primary}aishwariyakk@gmail.com} \textbar{}
+    \href{https://www.linkedin.com/in/aishwariyakk}{\color{primary}linkedin.com/in/aishwariyakk}
+  }
+\end{center}
+\vspace{-5pt}
+
+% ---------- SUMMARY ----------
+\section{Professional Summary}
+{\fontsize{8.25}{9.9}\selectfont
+Application Developer with \textbf{5+ years at IBM Consulting} combining \textbf{Google Cloud, Gemini Enterprise FDE, and GenAI/LLM automation} with enterprise IAM, cloud migration, and SAP transformations for \textbf{Airbus} and \textbf{Bombardier}. Delivered zero-error cleanups (28,000+ objects), 67-app GCP migration discovery, onsite Canada UAT, and 1,500+ SLA tickets with \textbf{10/10 NPS}, \textbf{98\% uptime}, and \textbf{103\% utilization}. \textbf{4x GCP Certified} (Architect, Data Eng., GenAI Leader), \textbf{2x Gemini CPS}, \textbf{IBM Cloud Hero}, and \textbf{IEEE TENCON 2025} author.
+}
+
+% ---------- EXPERIENCE ----------
+\section{Experience}
+
+\resumeSubheading
+  {Application Developer}{IBM India Pvt. Ltd. (IBM Consulting) --- Bengaluru, India}
+  {Sep 2022 -- Present}
+  {Streams: Airbus (ITIM, ARMS, WQS FRACAS) \& Bombardier (WQS FRACAS, ITIM/ARMS/MFA, SAP SuccessFactors C4C/ECSC)}
+\begin{itemize}\fontsize{8.25}{9.85}\selectfont
+  \item \textbf{GenAI, LLM \& Workflow Automation:} Built LLM-assisted ITSM and productivity tools including \textbf{Incident Resolution Analyst} (structured resolution notes in IBM Consulting Advantage, adopted team-wide), \textbf{FocusFlow} (2026 watsonx Challenge), \textbf{ICA Reminder} (IBM Bob), and \textbf{Watson Assistant Skill Connect}; authored an approved PDD for \textbf{4 ITIM automations}.
+  \item \textbf{High-Risk Enterprise Transformations:} Led Airbus ITIM Cleanup deleting \textbf{28,000+ LDAP/ITIM objects} with \textbf{zero errors} via reconciliation \& rollback controls; executed \textbf{Oblivion} segregation, Sun LDAP $\rightarrow$ \textbf{Oracle OUD 14c} cutover, and Bombardier's \textbf{SAP ECC PR2} upgrade (first in 14 yrs).
+  \item \textbf{IAM Provisioning \& Onsite UAT:} Added custom \texttt{AI-KEYS} object class across ITIM \texttt{BALdapProfile} assembly lines (\texttt{erALConfig}) for \textbf{Grizzly V3}, enabling \texttt{AI-UniversalLogon} FIM sync (\textbf{``Satisfied'' OSAT}); led \textbf{onsite Montreal UAT}, Grizzly v4.1, BEAVER Pilot, bulk SSL renewals, and Win 11 CATIA/ENOVIA validation (\textbf{``Very Satisfied'' OSAT}).
+  \item \textbf{Operational \& Client Excellence:} Resolved \textbf{1,470+ tickets} (2023--2026; 400 in 2026) with zero preventable SLA misses, \textbf{98\% uptime}, and \textbf{103\% utilization}; achieved \textbf{10/10 NPS} (P8Q94 ITIM, WQS FRACAS) and \textbf{8/10 NPS} (Supplier On-Boarding), and managed quarterly SAP C4C upgrades \& CPI iFlows.
+\end{itemize}
+
+\resumeSubheading
+  {Associate System Engineer}{IBM India Pvt. Ltd. (IBM Consulting) --- Bengaluru, India}
+  {Aug 2021 -- Sep 2022}
+  {}
+\begin{itemize}\fontsize{8.25}{9.85}\selectfont
+  \item \textbf{Google Cloud Migration \& Discovery:} Orchestrated \textbf{GCP lift-and-shift} migration (TESLA) yielding \textbf{10\% efficiency gain} and \textbf{$\sim$5\% faster delivery}; evaluated \textbf{67 enterprise apps} in TESLA-X discovery via Delivery Curator for Day-1 GCP \& Day-2 separation plans.
+  \item \textbf{COTS \& Portal Engineering:} Extended Vault for AHMS LSAP (Global 7500, Global, Challenger ACLs/views) and resolved \textbf{167+ incidents/RITMs} across Java COTS, ITIM/ARMS/MFA, and resource onboarding for 5+ A\&D teams.
+\end{itemize}
+
+\resumeSubheading
+  {Electronics Engineer Intern}{Axxonet System Technologies Pvt. Ltd. --- Bengaluru, India}
+  {Feb 2021 -- Apr 2021}
+  {}
+\begin{itemize}\fontsize{8.3}{10.0}\selectfont
+  \item Revamped FPGA IP cores in \textbf{VHDL/Verilog} (\textbf{10\% performance gain}); built a FIFO layer cutting transfer latency by \textbf{20\%} and boosting NIOS II utilization by \textbf{15\%}.
+\end{itemize}
+
+% ---------- PROJECTS ----------
+\section{Google Cloud, FDE \& GenAI Projects}
+\begin{itemize}\fontsize{8.25}{9.85}\selectfont
+  \item \textbf{GlobeTrotter AI --- Agentic Travel Planner (Build with Gemini, 2026):} Built and published on GitHub an end-to-end LLM travel agent featuring \textbf{persistent conversational memory}, \textbf{live destination retrieval/grounding}, \textbf{dynamic A2UI cards}, itineraries, and AI postcards.
+  \item \textbf{Gemini Enterprise Agent Architecture \& FDE Labs (Explore Hackathon \& Capability Day, 2026):} Applied \textbf{Gemini Enterprise FDE} patterns to build, deploy, and publish multi-step AI agents using \textbf{Gemini Enterprise, ADK, and Antigravity} (CLI Remote Session Provider); won both \textit{Gemini Enterprise \& ADK} and \textit{Cloud Dev in GCP} labs.
+  \item \textbf{Vertex AI, RAG \& BigQuery ML Pipelines (GCP Partner Labs \& L400 Challenge):} Built \textbf{RAG} retrieval workflows, prompt optimization, and analytics pipelines using \textbf{Vertex AI, Model Garden, BigQuery ML, and Dataflow}; earned \textbf{Vertex AI Expert (Top 300 APAC)} and \textbf{GenAI L400 (Top 500)} honors.
+  \item \textbf{Watson Assistant Skill Connect (IBM Consulting):} Built an omnichannel (Web Chat \& Phone) NLP/AI chatbot matching bench employees' Current/Prior Skill Sets (CSS/PSS) to open roles while automating Time@IBM and onboarding workflows.
+\end{itemize}
+
+% ---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+{\fontsize{8.25}{10.0}\selectfont
+\textbf{\color{primary}Google Cloud \& GenAI/LLM:} GCP (Vertex AI, Gemini Enterprise, ADK, Model Garden, BigQuery/BQML, Dataflow), Agentic AI, RAG, Prompt Engineering, Antigravity, IBM watsonx, IBM Bob, ICA, AWS, Azure\\
+\textbf{\color{primary}Enterprise Apps \& IAM:} IBM Tivoli Identity Manager (ITIM), Oracle OUD 14c / Sun LDAP, FIM, ARMS, SAP SuccessFactors (C4C, ECSC, ASK HR, CPI), WQS FRACAS, Delivery Curator\\
+\textbf{\color{primary}Languages, Data \& DevOps:} Python, Core Java / J2EE, SQL, Bash, PowerShell, Excel VBA, REST APIs, VHDL/Verilog, MySQL, PostgreSQL, Redis, Power BI, Tableau, Git, Docker, ITSM / UAT / PDD \& SOP Authoring\par
+}
+
+% ---------- CERTIFICATIONS, AWARDS & PUBLICATIONS ----------
+\section{Certifications, Awards \& Publications}
+\begin{itemize}\fontsize{8.2}{9.9}\selectfont
+  \item \textbf{Google Cloud:} Professional Cloud Architect (Jun 2024) \textbar{} Professional Data Engineer (Dec 2025) \textbar{} Generative AI Leader (Nov 2025) \textbar{} Cloud Digital Leader (Jun 2023) \textbar{} Certified Partner Specialist: Gemini Enterprise Agent Dev \& Deployment (2026).
+  \item \textbf{Multi-Cloud, AI \& Honors:} AWS Cloud Practitioner \textbar{} Azure \& M365 Fundamentals \textbar{} IBM watsonx.ai Adv. \textbar{} IBM ML Specialist \textbar{} \textbf{IBM GCP Capability Day 2026 Dual Winner} (Cloud Hero \& Learning Star) \textbar{} \textbf{IBM Hybrid Cloud Excellence Award 2025} \textbar{} \textbf{Champion Learner Gold} (2025--2026).
+  \item \textbf{IEEE TENCON 2025:} \textit{``Preserving Cluster Identity Across Time: An Incremental Cosine Similarity Approach''}, Malaysia, Oct 2025 (IEEE Xplore Feb 2026). \href{https://doi.org/10.1109/TENCON66050.2025.11375049}{\color{primary}DOI: 10.1109/TENCON66050.2025.11375049}
+  \item \textbf{Springer LNDECT Vol. 46 (2020):} \textit{``Zone Safe Traffic Assist System \& Automated Vehicle with Real Time Tracking \& Collision Notification''}. \href{https://doi.org/10.1007/978-3-030-38040-3_75}{\color{primary}DOI: 10.1007/978-3-030-38040-3\_75}
+\end{itemize}
+
+% ---------- EDUCATION ----------
+\section{Education}
+{\fontsize{8.25}{10.0}\selectfont
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l r @{}}
+  \textbf{M.Tech, VLSI \& Embedded Systems} --- Government Engineering College Idukki, KTU \textbar{} \textbf{CGPA: 8.82} & \textbf{\color{muted}2018 -- 2020} \\
+  \textbf{B.Tech, Electronics \& Comm. Engineering} --- Vimal Jyothi Engineering College, KU \textbar{} \textbf{CGPA: 8.10} & \textbf{\color{muted}2014 -- 2018} \\
+\end{tabular*}
+}
+
+\end{document}

@@ -1,0 +1,17 @@
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  isolation: isolate;
+}
+
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-main);
+  transform-origin: 0%;
+  z-index: 2000;
+}
